@@ -15,6 +15,8 @@ The harness has two layers:
 2. **Two settings that face the chat model** once speech is a tool call: every inference
    must be a tool call, and an interrupted speech is recorded as only what was heard.
 
+![The coordinator owns all conversation state; every model is an HTTP endpoint.](docs/architecture.png)
+
 All speech in this project is simulated: text "plays" at a fixed rate per character. No
 speech recognition, synthesis, or turn-detection model is run.
 
@@ -305,6 +307,7 @@ src/mip/stoptime.py     Times how fast a server stops generating after a cancel.
 src/mip/mock_server.py  Scripted OpenAI-compatible server for tests and offline runs.
 src/mip/baseline.py     Downloads and summarizes the published run metadata.
 test/                   Unit tests and committed unit test data.
+docs/                   The two figures used in the report.
 results/                Stored trials from the real-model experiments.
 ```
 
