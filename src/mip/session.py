@@ -87,10 +87,15 @@ class Session:
         primitives: Primitives = Primitives(),
         speech_as_tool: bool = False,
         max_inferences: int = 4,
+        record_heard_only: bool = False,
     ):
         self.primitives = primitives
         self.speech_as_tool = speech_as_tool
         self.max_inferences = max_inferences  # Per user turn, so a turn cannot loop.
+        # How an interrupted speak call enters the history. By default the call keeps
+        # its full text and the result carries what was heard. With this set, the call
+        # itself is rewritten to hold only what was heard.
+        self.record_heard_only = record_heard_only
         self._inferences = 0
         self._call_runs: dict[str, Run] = {}
         self.history: list[dict] = [{"role": "system", "content": system_prompt}]
@@ -307,6 +312,9 @@ class Session:
                 result = {"status": "failed", "error": "playback position unknown"}
             elif reason is EndReason.COMPLETED:
                 result = {"status": "completed"}
+            elif self.record_heard_only:
+                run.speak.arguments = {"text": " ".join(heard)}
+                result = {"status": "interrupted"}
             else:
                 result = {"status": "interrupted", "heard_prefix": " ".join(heard)}
             run.speak.result = json.dumps(result)

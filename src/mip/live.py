@@ -137,6 +137,15 @@ class LiveRunner:
                 raise TimeoutError(f"the session was not idle within {timeout_s} s")
             await asyncio.sleep(0.01)
 
+    async def wait_first_audio(self, timeout_s: float = 60.0) -> bool:
+        """Wait until the turn's reply is audible. False if it ended without audio."""
+        deadline = time.monotonic() + timeout_s
+        while self.session.latest.run_id not in self.first_audio_ms:
+            if self.session.idle or time.monotonic() > deadline:
+                return False
+            await asyncio.sleep(0.01)
+        return True
+
     async def wait_closed(self, run_id: int, timeout_s: float = 60.0) -> None:
         deadline = time.monotonic() + timeout_s
         while self.session.runs[run_id].state is not RunState.CLOSED:
@@ -205,10 +214,13 @@ async def run_dialog(config: dict, out_dir: str | Path | None = None) -> dict:
     """Run `config["turns"]` in order and return the transcript and each run's outcome.
 
     A turn gives `user` text, or `audio_path` to transcribe a WAV file first. It may
-    set `interrupt_after_ms` to speak over the reply that the turn produces. An optional
+    set `interrupt_after_ms` to speak over the reply that the turn produces, or
+    `interrupt_after_audio_ms` to do so that long after the reply becomes audible, and
+    `pause_before_ms` to wait before the turn starts. An optional
     `primitives` object turns protocol primitives off, for example
     `{"session": false}`. With `"speech_as_tool": true` the chat model is offered the
-    `speak` tool and the toy tools, and must support function calling.
+    `speak` tool and the toy tools, and must support function calling. In that mode
+    `"record_heard_only": true` rewrites an interrupted speak call to what was heard.
     """
     primitives = Primitives(**config.get("primitives", {}))
     speech_as_tool = config.get("speech_as_tool", False)
@@ -217,17 +229,30 @@ async def run_dialog(config: dict, out_dir: str | Path | None = None) -> dict:
         chat = OpenAIChat(http, Endpoint(**services["chat"]))
         speech = OpenAISpeech(http, Endpoint(**services["speech"]), **config.get("speech", {}))
         asr = OpenAITranscription(http, Endpoint(**services["transcription"]))
-        session = Session(system, primitives, speech_as_tool=speech_as_tool)
+        session = Session(
+            system,
+            primitives,
+            speech_as_tool=speech_as_tool,
+            record_heard_only=config.get("record_heard_only", False),
+        )
         runner = LiveRunner(session, chat, speech)
-        for turn in config["turns"]:
+        turn_of_run: dict[int, int] = {}
+        for index, turn in enumerate(config["turns"]):
+            await asyncio.sleep(turn.get("pause_before_ms", 0) / 1000)
             text = turn.get("user")
             if text is None:
                 text = await asr.transcribe(Path(turn["audio_path"]).read_bytes())
+            before = len(session.runs)
             runner.dispatch(session.user_turn_ready(text))
             if "interrupt_after_ms" in turn:
                 await asyncio.sleep(turn["interrupt_after_ms"] / 1000)
                 runner.dispatch(session.user_speech_started())
+            elif "interrupt_after_audio_ms" in turn:
+                if await runner.wait_first_audio():
+                    await asyncio.sleep(turn["interrupt_after_audio_ms"] / 1000)
+                    runner.dispatch(session.user_speech_started())
             await runner.wait_idle()
+            turn_of_run.update({run_id: index for run_id in list(session.runs)[before:]})
         for task in list(runner.tool_tasks):
             task.cancel()  # The dialog is over; nobody is left to receive the result.
     result = {
@@ -235,6 +260,8 @@ async def run_dialog(config: dict, out_dir: str | Path | None = None) -> dict:
         "runs": [
             {
                 "run_id": run.run_id,
+                "turn": turn_of_run.get(run.run_id),
+                "text": run.text,
                 "end_reason": run.end_reason.value,
                 "error": run.error,
                 "first_text_ms": runner.first_text_ms.get(run.run_id),
