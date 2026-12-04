@@ -9,6 +9,7 @@ Targets
   baseline  Summarize the downloaded files.
   live      Run config/live.json against OpenAI-compatible endpoints.
   probe     Ask a real chat model what it last said, with primitives removed.
+  toolprobe Test whether a real chat model can speak and use tools through tool calls.
   all       data, baseline, ablation, tools.
   clean     Delete everything this script builds.
 """
@@ -84,9 +85,22 @@ def build_probe() -> None:
 
     from mip.probe import run_probe, write_summary
 
-    summary = asyncio.run(run_probe(load_live_config()))
+    config = load_live_config()
+    summary = asyncio.run(run_probe(config, repeats=config.get("repeats", 10)))
     path = write_summary(summary, ROOT / "outputs")
     print(json.dumps({key: summary[key] for key in ("counts", "first_text_ms")}, indent=2))
+    print(f"Wrote {path.relative_to(ROOT)}")
+
+
+def build_toolprobe() -> None:
+    import asyncio
+
+    from mip.toolprobe import run_toolprobe, write_summary
+
+    config = load_live_config()
+    result = asyncio.run(run_toolprobe(config, repeats=config.get("repeats", 10)))
+    path = write_summary(result, ROOT / "outputs")
+    print(json.dumps({k: v["summary"] for k, v in result["harness"].items()}, indent=2))
     print(f"Wrote {path.relative_to(ROOT)}")
 
 
@@ -104,7 +118,7 @@ def build_test() -> None:
 def main(targets: list[str]) -> None:
     if not targets:
         sys.exit(__doc__)
-    known = {"test", "ablation", "tools", "data", "baseline", "live", "probe", "all", "clean"}
+    known = {"test", "ablation", "tools", "data", "baseline", "live", "probe", "toolprobe", "all", "clean"}
     unknown = set(targets) - known
     if unknown:
         sys.exit(f"Unknown targets: {sorted(unknown)}\n{__doc__}")
@@ -127,6 +141,8 @@ def main(targets: list[str]) -> None:
         build_live()
     if "probe" in targets:
         build_probe()
+    if "toolprobe" in targets:
+        build_toolprobe()
 
 
 if __name__ == "__main__":
