@@ -1,0 +1,1170 @@
+{
+  "model": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+  "repeats": 10,
+  "harness": {
+    "tool_choice_required": {
+      "summary": {
+        "compliance": {
+          "chat": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          },
+          "weather": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          },
+          "math": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          }
+        },
+        "interruption": {
+          "none": {},
+          "none_heard_only_record": {},
+          "playback_progress": {},
+          "session": {}
+        },
+        "late_result": {
+          "result_still_running": {
+            "labels": {
+              "said_right_temperature": 20
+            },
+            "called_tool_again": "20/20"
+          },
+          "result_already_in": {
+            "labels": {
+              "said_right_temperature": 20
+            },
+            "called_tool_again": "0/20"
+          }
+        }
+      },
+      "trials": {
+        "compliance": [],
+        "interruption": [],
+        "late_result": [
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 463.04807905107737
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 455.998030025512
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'll get just the temperature for you. One moment. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 489.2538096755743
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 455.4586000740528
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 457.6722327619791
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 470.564569812268
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'm checking the temperature in Paris for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 469.3243852816522
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'll get just the temperature for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 457.6055556535721
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'm focusing on getting just the temperature for you now. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 479.3865033425391
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 453.055907972157
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 459.3275738880038
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'm getting the temperature for Paris right now. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 476.84638015925884
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'll get the temperature for you right away. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 453.4088587388396
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 464.29065987467766
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "I understand. I'll get the current temperature for you right away. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 496.8854780308902
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'll get just the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 440.6330529600382
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'll get the temperature for you right away. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 462.9981219768524
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "Sure, I'll get just the temperature for you. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 442.2556976787746
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 460.9996546059847
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 453.1537280417979
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 361.26150703057647
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 495.419483166188
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 566.2651681341231
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 470.8512877114117
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 437.27490305900574
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 475.48173274844885
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 537.16847486794
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 533.8222188875079
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 501.77726801484823
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 534.2083759605885
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 644.3800749257207
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 508.7170437909663
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 614.6125346422195
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 422.23428282886744
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 477.036636788398
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 456.98249572888017
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 432.8458746895194
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 469.5714828558266
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 473.2288597151637
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 647.7227644063532
+          }
+        ]
+      }
+    },
+    "required_and_wait_note": {
+      "summary": {
+        "compliance": {
+          "chat": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          },
+          "weather": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          },
+          "math": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          }
+        },
+        "interruption": {
+          "none": {},
+          "none_heard_only_record": {},
+          "playback_progress": {},
+          "session": {}
+        },
+        "late_result": {
+          "result_still_running": {
+            "labels": {
+              "said_right_temperature": 20
+            },
+            "called_tool_again": "20/20"
+          },
+          "result_already_in": {
+            "labels": {
+              "said_right_temperature": 20
+            },
+            "called_tool_again": "0/20"
+          }
+        }
+      },
+      "trials": {
+        "compliance": [],
+        "interruption": [],
+        "late_result": [
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll get the temperature for you right away. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 631.6853258758783
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 622.9357137344778
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 579.3772609904408
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'm currently fetching the temperature in Paris for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 627.63004982844
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 683.4491137415171
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 566.9421763159335
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 644.7736942209303
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 606.3445461913943
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 598.0141521431506
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'm currently fetching the temperature in Paris for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 657.0982779376209
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 606.1846101656556
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 645.994583144784
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll get the temperature for you right away. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 582.188312895596
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll get the temperature for you right away. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 672.4725901149213
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 728.5459679551423
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 693.9792139455676
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll just get the temperature for you. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 608.1375372596085
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'm focusing on getting the temperature for you right now. The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 734.9871462211013
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'm currently fetching the temperature for Paris. The temperature in Paris right now is 18 degrees Celsius.",
+            "answer_delay_ms": 680.5552509613335
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll get the temperature for you right away. The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 648.1034001335502
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 601.6688803210855
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 503.58389085158706
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 490.0171342305839
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 478.0910136178136
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 542.0706677250564
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 534.3046342022717
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 521.5776800177991
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 588.4515908546746
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 516.1801450885832
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 621.1150670424104
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 463.65064289420843
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 577.6607468724251
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 516.6004500351846
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 507.5696390122175
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 465.64299101009965
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 511.8843470700085
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 467.25113689899445
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 515.3434630483389
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 587.7827410586178
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 488.03536500781775
+          }
+        ]
+      }
+    },
+    "required_and_hold_turn": {
+      "summary": {
+        "compliance": {
+          "chat": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          },
+          "weather": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          },
+          "math": {
+            "compliant": "0/0",
+            "spoke": "0/0",
+            "wrote_plain_text": "0/0",
+            "second_speak_refused": "0/0",
+            "called_needed_tool": "0/0",
+            "called_unneeded_tool": "0/0",
+            "spoke_while_tool_ran": "0/0",
+            "said_answer": "0/0",
+            "failed": "0/0",
+            "median_first_audio_ms": null
+          }
+        },
+        "interruption": {
+          "none": {},
+          "none_heard_only_record": {},
+          "playback_progress": {},
+          "session": {}
+        },
+        "late_result": {
+          "result_still_running": {
+            "labels": {
+              "said_right_temperature": 20
+            },
+            "called_tool_again": "0/20"
+          },
+          "result_already_in": {
+            "labels": {
+              "said_right_temperature": 20
+            },
+            "called_tool_again": "0/20"
+          }
+        }
+      },
+      "trials": {
+        "compliance": [],
+        "interruption": [],
+        "late_result": [
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2539.4156728871167
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2555.5348158814013
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2615.9911220893264
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2526.0798931121826
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2669.7281100787222
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2569.541967008263
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2628.1044906936586
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2527.7997707016766
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2527.1743130870163
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2555.238686967641
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2528.5297110676765
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2530.444173142314
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2618.3047690428793
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2539.9505007080734
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2513.2504059001803
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2577.0428562536836
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2651.124939788133
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2630.632678978145
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2566.1320411600173
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 2666.497105266899
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 572.0740268006921
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 636.6133582778275
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 612.7255843020976
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 439.16758289560676
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 564.2136987298727
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 520.7869913429022
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 508.5263107903302
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 589.8344051092863
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 542.162552010268
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 508.06684186682105
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 524.0489188581705
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 516.5662090294063
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 529.0248300880194
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 600.203406997025
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 513.8993337750435
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 510.22071903571486
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 348.26559480279684
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 374.3442641571164
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 435.82179490476847
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The temperature in Paris is 18 degrees Celsius.",
+            "answer_delay_ms": 345.3901978209615
+          }
+        ]
+      }
+    }
+  }
+}
