@@ -53,7 +53,16 @@ WEATHER_TURN = (
     "Tell me a little about the city while you look it up."
 )
 ASK_AGAIN_TURN = "Sorry to cut in. I only need the temperature in Paris."
-HARNESSES = {"tool_choice_auto": {}, "tool_choice_required": {"tool_choice": "required"}}
+HARNESSES = {
+    "tool_choice_auto": {},
+    "tool_choice_required": {"tool_choice": "required"},
+    # As above, and the system prompt asks for speech while a slow tool runs.
+    "required_and_filler": {"tool_choice": "required"},
+}
+FILLER_INSTRUCTIONS = (
+    "When you call a slow tool, also call speak in the same reply to tell the user "
+    "what you are doing, so that they are not left in silence."
+)
 # Interruption conditions: primitives removed, and how the cut-off speech is recorded.
 RECORDS = {
     "none": {},
@@ -273,11 +282,13 @@ def _with_params(config: dict, params: dict) -> dict:
 
 async def run_toolprobe(config: dict, repeats: int = 10, heard_ms: int = 1500) -> dict:
     result = {"model": config["services"]["chat"]["model"], "repeats": repeats, "harness": {}}
-    for name in config.get("harnesses") or list(HARNESSES):
+    for name in config.get("harnesses") or ["tool_choice_auto", "tool_choice_required"]:
         harness = _with_params(config, HARNESSES[name])
+        if name == "required_and_filler":
+            harness["system"] = f"{config['system']} {FILLER_INSTRUCTIONS}"
         compliance = await run_compliance(harness, repeats)
         interruption = await run_interruption(harness, repeats * 2, heard_ms)
-        late = await run_late_result(harness, repeats * 2, heard_ms=800)
+        late = await run_late_result(harness, repeats * 2, heard_ms=600)
         result["harness"][name] = {
             "summary": summarize(compliance, interruption, late),
             "trials": {
