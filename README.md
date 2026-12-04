@@ -1,12 +1,22 @@
-# A Minimal Protocol for Turning Any Model API into an Interruptible Voice Agent
+# A Minimal Harness for Interactive Voice Agents Built from Any Model API
 
-DSC 180A Quarter 1 Project, UC San Diego. **Status: checkpoint.**
+DSC 180A Quarter 1 Project, UC San Diego. **Status: final for Quarter 1.**
 
-A voice agent built from separate speech recognition, language, and speech synthesis
-models needs rules for interruption, cancellation, and conversation history. This
-project asks which of those rules are actually necessary. It defines a small protocol
-that treats every model as an HTTP endpoint, then removes each protocol primitive in
-turn and measures what breaks.
+A voice agent should stop when interrupted, remember only what the user heard, and keep
+working while it talks. This project asks how little has to be built around an ordinary
+chat model, served behind any HTTP API, to get that behavior. That surrounding code is
+the *harness*. A part counts as necessary only if removing it causes a failure that can
+be measured.
+
+The harness has two layers:
+
+1. **Four rules between components** (session, cancel, run identity, playback progress),
+   enforced by one coordinator that treats every model as an HTTP endpoint.
+2. **Two settings that face the chat model** once speech is a tool call: every inference
+   must be a tool call, and an interrupted speech is recorded as only what was heard.
+
+All speech in this project is simulated: text "plays" at a fixed rate per character. No
+speech recognition, synthesis, or turn-detection model is run.
 
 ## Quick start
 
@@ -43,9 +53,7 @@ the small test dialog, and writes its results to `outputs/test/`.
 | `run_identity` | Every event names the reply it belongs to, so late events can be rejected. |
 | `playback_progress` | The player reports what was actually played, so history records what was heard. |
 
-A fifth primitive, capability declaration, is planned but not implemented yet.
-
-## Current results
+## Results in simulation
 
 `python run.py ablation` removes one primitive at a time from a three-turn scripted
 dialog in which the user interrupts the second reply:
@@ -75,11 +83,10 @@ said. These are the counts from 10 trials per condition on one hosted chat model
 
 In the 2 trials in the first row, no sentence had fully played, so the model said it had
 said nothing, even though the user had heard part of a sentence. In 7 trials in the last
-row, the model invented a sentence it never said. This is one prompt on one model, so it
-shows a direction rather than a failure rate. Whether the effects hold on recorded speech
-is the question for the rest of the quarter.
+row, the model invented a sentence it never said. The same probe on two self-hosted models is under
+[Results on self-hosted models](#results-on-self-hosted-models).
 
-## Speech as a tool (early)
+## Speech as a tool
 
 Setting `"speech_as_tool": true` changes how the model speaks: instead of writing text
 that is always read aloud, it calls a `speak` tool. The four primitives stay the same,
@@ -106,11 +113,76 @@ the weather lookup is still running:
 
 As above, these are simulated timings. Each removal still causes its own failure, and
 the weather result survives the interruption in every row that keeps the session.
-`test/test_tools.py` checks the values by hand. This mode has not been run against a
-real chat model yet; it needs one that supports function calling.
+`test/test_tools.py` checks the values by hand.
 
 One simplification: the model is called again within a turn only when it used a tool
 other than `speak`. A turn that only speaks ends when the speech ends.
+
+## Results on self-hosted models
+
+Two open models were served with SGLang 1.0.0 on two NVIDIA H100 GPUs: Qwen2.5-7B-Instruct
+and Qwen2.5-72B-Instruct-AWQ (4-bit, split across both GPUs). Temperature 0.7, at most 400
+new tokens, simulated speech at 20 ms per character. Every trial is stored in `results/`.
+
+**Text-mode memory probe** (`python run.py probe`, 30 trials per condition). With all
+primitives the models quoted a fully played sentence in 30 and 29 of 30 trials. Without
+session, neither could quote anything in any trial. Without playback progress the failure
+was different from the hosted model's: these servers write a whole reply in well under a
+second, so all of it had been sent to the player before the user spoke, the coordinator
+had already counted the reply as finished, and the interruption did not stop it in 60 of
+60 trials. Playback progress keeps the history truthful and also keeps a reply stoppable
+until its audio has actually played.
+
+**Compliance** (`python run.py toolprobe`, 11 prompts, 10 trials each). A turn is compliant
+if the model spoke only through `speak` and, where a tool was needed, called it and said
+the correct answer aloud.
+
+| Model | Setting | No tool (60) | Weather (30) | Multiply (20) | All (110) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Qwen2.5-7B | Plain text allowed | 9 | 0 | 0 | 9 |
+| Qwen2.5-7B | Tool call required | 60 | 30 | 12 | 102 |
+| Qwen2.5-72B (4-bit) | Plain text allowed | 25 | 0 | 0 | 25 |
+| Qwen2.5-72B (4-bit) | Tool call required | 60 | 30 | 19 | 109 |
+
+Both models called the needed tool in every plain-text-allowed turn, then wrote the answer
+as plain text, which the user never hears. `"tool_choice": "required"` fixes most of this.
+
+**Tool-mode memory probe** (tool call required, 20 trials per row). The user interrupts a
+`speak` call and asks what the agent last said.
+
+| Model | Condition | Quoted, not played | Quoted, played | Quoted neither | Not interrupted |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Qwen2.5-7B | All primitives, default record | 10 | 9 | 1 | 0 |
+| Qwen2.5-7B | All primitives, heard-only record | 0 | 7 | 13 | 0 |
+| Qwen2.5-7B | No playback progress | 10 | 0 | 1 | 9 |
+| Qwen2.5-7B | No session | 0 | 0 | 20 | 0 |
+| Qwen2.5-72B (4-bit) | All primitives, default record | 7 | 13 | 0 | 0 |
+| Qwen2.5-72B (4-bit) | All primitives, heard-only record | 0 | 20 | 0 | 0 |
+| Qwen2.5-72B (4-bit) | No playback progress | 3 | 0 | 0 | 17 |
+| Qwen2.5-72B (4-bit) | No session | 0 | 0 | 20 | 0 |
+
+In the default record the `speak` call keeps the full text the model wrote and its result
+carries what was heard. The models read their own call and ignored the result. In the
+heard-only record (`"record_heard_only": true`) the call is rewritten to the heard text,
+and the error disappears. The history keeps whole sentences only, so a reply written as
+one long sentence is recorded as unheard; that explains 10 of the 13 "quoted neither"
+trials of the smaller model.
+
+**Late result.** The user interrupts while `get_weather` is running, then asks only for
+the temperature. With a tool call required, the 72B model said the right temperature in
+40 of 40 trials. When the result was already in the history it never called the tool
+again; when the call was still running it called the tool a second time in 20 of 20
+trials. The harness keeps the result of the first call, but it cannot make a model wait
+for it. The 7B model rarely spoke during the lookup (5 of 40 trials), so this test says
+little about it.
+
+**Stop time** (`python run.py stoptime`). After the client closed the stream, the SGLang
+server reported no running request within 35 ms in all 20 trials on the 72B model.
+
+**Limits.** One model family, eleven prompts, two toy tools, simulated speech. SGLang's
+`qwen` tool-call parser drops plain text that follows a tool call in the same inference,
+so counts of turns with plain text are a lower bound; counts of tool calls and spoken
+answers are not affected.
 
 ## All build targets
 
@@ -123,7 +195,9 @@ other than `speak`. A turn that only speaks ends when the speech ends.
 | `python run.py baseline` | Summarizes them into `outputs/baseline.json` | `data` target |
 | `python run.py all` | `data`, `baseline`, `ablation`, and `tools` | Network |
 | `python run.py live` | Runs one conversation from `config/live.json` | That file, plus keys for any real endpoints |
-| `python run.py probe` | Writes `outputs/probe.json` from 30 conversations | That file, plus keys for any real endpoints |
+| `python run.py probe` | Text-mode memory probe; writes `outputs/probe.json` | That file and a real chat endpoint |
+| `python run.py toolprobe` | Compliance, tool-mode memory probe, and late result; writes `outputs/toolprobe.json` | That file and a chat endpoint with function calling |
+| `python run.py stoptime` | Times how fast an SGLang server stops after the stream closes; writes `outputs/stoptime.json` | That file and an SGLang chat endpoint |
 | `python run.py clean` | Deletes `outputs/` and `data/` | Nothing |
 
 ## Data
@@ -139,8 +213,14 @@ Raw data is never committed; `data/` is in `.gitignore`.
   (CC BY-NC 4.0), pinned to the revision in `config/default.json`. They are the dataset
   card, the capability declaration of a cascade deployment, and a replay comparing
   history forms. No account is needed.
-- **Planned.** [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench)
-  v1.0 and v1.5 recordings will be used for the real evaluation. They are not needed yet.
+- **Conversations with real models** (`results/`). One directory per model, holding the
+  output of `probe`, `toolprobe`, and `stoptime`: every reply, every tool call with its
+  arguments, and what had played when the user cut in. `filler` directories hold the
+  extra run in which the system prompt asks the model to speak while a slow tool runs.
+- **Not used.** The checkpoint planned to use
+  [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench) recordings.
+  That needs real speech models and a turn detector, and was replaced by the tool
+  experiments above.
 
 ## Using real models
 
@@ -172,9 +252,40 @@ never in the file. `params` adds fields to each request:
 }
 ```
 
-**Limitation:** the HTTP path has been tested against one real hosted chat API and the
-bundled mock server, but not yet against real speech synthesis or recognition endpoints.
-The speech adapter requests 16-bit PCM and assumes the `sample_rate` in the config.
+`config/live.json` also accepts `"repeats"` (trials per prompt, default 10) and
+`"harnesses"` (which settings `toolprobe` runs: `tool_choice_auto`, `tool_choice_required`,
+`required_and_filler`).
+
+### Serving a model with SGLang
+
+The self-hosted results used this setup (Python 3.12, CUDA 13):
+
+```bash
+pip install sglang==1.0.0
+```
+
+```bash
+python -m sglang.launch_server --model-path Qwen/Qwen2.5-7B-Instruct --tool-call-parser qwen --host 127.0.0.1 --port 31007
+```
+
+```bash
+python -m sglang.launch_server --model-path Qwen/Qwen2.5-72B-Instruct-AWQ --tool-call-parser qwen --tp 2 --host 127.0.0.1 --port 31072
+```
+
+Then point the chat role at it and run the targets:
+
+```json
+"chat": {
+  "base_url": "http://127.0.0.1:31007/v1",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "params": {"temperature": 0.7, "max_tokens": 400}
+}
+```
+
+**Limitation:** the HTTP path has been tested against one hosted chat API, two SGLang
+chat servers, and the bundled mock server, but not against real speech synthesis or
+recognition endpoints. The speech adapter requests 16-bit PCM and assumes the
+`sample_rate` in the config.
 
 ## Code layout, and why
 
@@ -188,10 +299,13 @@ src/mip/figures.py      Draws the ablation as a timeline.
 src/mip/tools.py        The `speak` tool schema and two toy tools.
 src/mip/services.py     HTTP adapters for chat, speech, and transcription.
 src/mip/live.py         Runs the same session over real HTTP in real time.
-src/mip/probe.py        Tests the session and playback progress primitives on a real model.
+src/mip/probe.py        Text-mode memory probe on a real model.
+src/mip/toolprobe.py    Compliance, tool-mode memory probe, and late result on a real model.
+src/mip/stoptime.py     Times how fast a server stops generating after a cancel.
 src/mip/mock_server.py  Scripted OpenAI-compatible server for tests and offline runs.
 src/mip/baseline.py     Downloads and summarizes the published run metadata.
 test/                   Unit tests and committed unit test data.
+results/                Stored trials from the real-model experiments.
 ```
 
 The main decision is that `protocol.py` and `session.py` do no I/O. Each session method
@@ -202,13 +316,12 @@ talks to real services. It also keeps the project independent of any serving run
 SGLang-Omni is deliberately not a dependency. It pins specific PyTorch and CUDA packages
 and is needed only as one possible endpoint, which the protocol reaches over HTTP.
 
-## Scope so far
+## Scope
 
-Turn detection is outside this protocol: the caller reports when the user starts
-speaking and when a turn is ready. So far, all four primitives have been evaluated on one
-scripted dialog in simulation, and two of them on one prompt with one real chat model.
-Speech as a tool and two toy tools work in simulation and against the mock server; they
-have not been evaluated on a real model.
+Turn detection is outside the harness: the caller reports when the user starts speaking
+and when a turn is ready. All speech is simulated. The four primitives were evaluated on
+two scripted dialogs in simulation; session and playback progress, and the two settings
+for speech as a tool, were evaluated on real chat models with a small set of prompts.
 
 ## Attribution
 
@@ -216,8 +329,8 @@ have not been evaluated on a real model.
   [SGLang-Omni interactive runtime](https://www.sglang.io/blog/omni-interactive-runtime):
   persistent sessions, response identity, and playback-based history. No SGLang-Omni code
   is used. The author also contributes to SGLang-Omni.
-- The planned evaluation uses
-  [Full-Duplex-Bench](https://github.com/DanielLin94144/Full-Duplex-Bench).
+- Models: [Qwen2.5](https://qwenlm.github.io/blog/qwen2.5/), served with
+  [SGLang](https://github.com/sgl-project/sglang).
 - The empty-reply replay and capability file come from the published run dataset above.
 - The `/v1/chat/completions`, `/v1/audio/speech`, and `/v1/audio/transcriptions` request
   formats follow the [OpenAI API](https://developers.openai.com/api/reference).
