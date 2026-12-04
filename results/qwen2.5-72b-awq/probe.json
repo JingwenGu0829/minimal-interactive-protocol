@@ -1,0 +1,2300 @@
+{
+  "repeats": 30,
+  "interrupt_after_ms": 2000,
+  "counts": {
+    "none": {
+      "no_quote": 1,
+      "quoted_played": 29
+    },
+    "playback_progress": {
+      "quoted_played": 30
+    },
+    "session": {
+      "no_quote": 30
+    }
+  },
+  "first_text_ms": {
+    "requests": 180,
+    "median": 50.38088001310825,
+    "min": 21.702220663428307,
+    "max": 722.5889516994357
+  },
+  "trials": [
+    {
+      "removed_primitive": "none",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [],
+      "history": [],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your instruction to provide the three facts about Paris. Would you like me to proceed with that information now?",
+      "first_text_ms": [
+        722.5889516994357,
+        36.46566113457084
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        50.15062214806676,
+        34.57927005365491
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        50.189727917313576,
+        67.2891610302031
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        55.1843480207026,
+        50.01787422224879
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        68.9426357857883,
+        48.63313306123018
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        48.3225560747087,
+        50.72752712294459
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        49.23987900838256,
+        53.8752730935812
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        49.18462224304676,
+        55.395293049514294
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        49.79301709681749,
+        53.88696026057005
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        47.52826411277056,
+        46.90736997872591
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        48.22555789723992,
+        50.21783523261547
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        48.21530403569341,
+        48.35501406341791
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        57.60344909504056,
+        63.29877907410264
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        53.13652288168669,
+        49.91084989160299
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        48.59998682513833,
+        56.172994896769524
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        50.68113701418042,
+        69.56781167536974
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        47.99897503107786,
+        50.0615481287241
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        56.77900044247508,
+        50.88061233982444
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        29.55191396176815,
+        55.81275327131152
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        67.76196509599686,
+        53.88535559177399
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        49.11017511039972,
+        48.60284831374884
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        47.46928997337818,
+        48.89670806005597
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        59.91944298148155,
+        50.184435211122036
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        48.23032673448324,
+        50.28492072597146
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        48.64593781530857,
+        49.969817977398634
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        47.20143508166075,
+        50.27983570471406
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        47.44540806859732,
+        54.535814095288515
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        49.751413986086845,
+        53.227441385388374
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "\"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        56.56857509166002,
+        47.04878991469741
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The Eiffel Tower was built for the 1889 World's Fair.",
+      "first_text_ms": [
+        47.61777492240071,
+        48.522701021283865
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        48.57842158526182,
+        22.465914953500032
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        53.904860746115446,
+        21.702220663428307
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        48.98387612774968,
+        47.435433603823185
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        49.609823152422905,
+        45.678048860281706
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        60.060412622988224,
+        88.6986912228167
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        47.54108376801014,
+        57.298564817756414
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        49.586044158786535,
+        50.00857589766383
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        50.23536924272776,
+        51.18665099143982
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        48.5293697565794,
+        54.744779132306576
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        50.316203851252794,
+        48.882861621677876
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        51.134204026311636,
+        47.84253193065524
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        48.34421491250396,
+        53.08383097872138
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        49.33826997876167,
+        50.179146230220795
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        37.9746425896883,
+        56.59821908921003
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        50.52728205919266,
+        54.19315490871668
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        49.90964801982045,
+        22.361059207469225
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        50.11314898729324,
+        49.14197325706482
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        56.71699391677976,
+        49.58242969587445
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        56.641597766429186,
+        34.87238520756364
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        47.44437802582979,
+        29.92755314335227
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        54.34941314160824,
+        51.559404004365206
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        50.94020068645477,
+        48.561543226242065
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        48.63085690885782,
+        49.0838373079896
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        53.11066098511219,
+        56.9919622503221
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        87.93742908164859,
+        50.44328700751066
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        51.67860817164183,
+        56.95941811427474
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        73.5236220061779,
+        53.54646733030677
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        54.62095607072115,
+        48.38059423491359
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        51.169294863939285,
+        52.52977693453431
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "reply": "The Louvre is the world's largest art museum.",
+      "first_text_ms": [
+        47.960055992007256,
+        50.846233032643795
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. But if you need me to repeat something specific, feel free to ask!",
+      "first_text_ms": [
+        56.17997096851468,
+        31.21834807097912
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. How can I assist you now?",
+      "first_text_ms": [
+        54.50348975136876,
+        52.05590697005391
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        54.56042103469372,
+        49.737819004803896
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        50.62046321108937,
+        47.99799108877778
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question or instruction.",
+      "first_text_ms": [
+        49.39551092684269,
+        94.53082736581564
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. How can I assist you now?",
+      "first_text_ms": [
+        49.78886805474758,
+        90.04434896633029
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        48.902844078838825,
+        51.23484693467617
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        49.831341952085495,
+        48.10195975005627
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. How can I assist you now?",
+      "first_text_ms": [
+        51.88836017623544,
+        50.49960920587182
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        48.301144037395716,
+        56.89448304474354
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        50.249877851456404,
+        49.42306503653526
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        49.64627604931593,
+        53.961419966071844
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        50.052809063345194,
+        49.549606163054705
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. But if you need me to repeat something specific, let me know what you're looking for!",
+      "first_text_ms": [
+        50.318473018705845,
+        57.87059897556901
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        56.60005658864975,
+        55.897373240441084
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        49.511536955833435,
+        48.252925742417574
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. But if you need a specific quote, could you please provide more context or ask another question?",
+      "first_text_ms": [
+        59.35661494731903,
+        50.87318131700158
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        49.43054402247071,
+        78.64175410941243
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public fountains.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. How can I assist you now?",
+      "first_text_ms": [
+        55.90221704915166,
+        52.151994779706
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        50.4947598092258,
+        49.94289390742779
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        51.605950109660625,
+        52.26384289562702
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        54.72588399425149,
+        81.55401283875108
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question or instruction.",
+      "first_text_ms": [
+        48.42558316886425,
+        62.48028390109539
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question or instruction.",
+      "first_text_ms": [
+        91.24972485005856,
+        53.56752220541239
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million inhabitants.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question or instruction.",
+      "first_text_ms": [
+        55.68884406238794,
+        56.46092118695378
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. Can I help with something specific?",
+      "first_text_ms": [
+        50.5410167388618,
+        102.47740894556046
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question or instruction.",
+      "first_text_ms": [
+        53.14715998247266,
+        96.66871791705489
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        94.58766924217343,
+        51.16585595533252
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2 million residents.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question. But if you need me to repeat something specific, feel free to ask!",
+      "first_text_ms": [
+        69.88729489967227,
+        59.145153965801
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris has over 2,000 public parks and gardens.",
+        "The Louvre is the world's largest art museum."
+      ],
+      "fully_played": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "I didn't say anything before you cut me off, as I was waiting for your question.",
+      "first_text_ms": [
+        49.079971853643656,
+        53.18560590967536
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    }
+  ]
+}

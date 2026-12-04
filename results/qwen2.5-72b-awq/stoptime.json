@@ -1,0 +1,113 @@
+{
+  "model": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+  "close_after_ms": 500,
+  "requests": 20,
+  "stopped": 20,
+  "stop_ms": {
+    "median": 34.770765574648976,
+    "min": 34.54262111335993,
+    "max": 35.39100242778659
+  },
+  "trials": [
+    {
+      "running_before_close": 1,
+      "stop_ms": 35.11759079992771,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.92617653682828,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.59900291636586,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.75715219974518,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 35.39100242778659,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.691087901592255,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.74944597110152,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.77185033261776,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.69876712188125,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 35.18661018460989,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.54262111335993,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.956902265548706,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.741456620395184,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.89097114652395,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.76968081668019,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.74760474637151,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.75173795595765,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.88775622099638,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 35.32378375530243,
+      "chunks": 93
+    },
+    {
+      "running_before_close": 1,
+      "stop_ms": 34.86910695210099,
+      "chunks": 93
+    }
+  ]
+}

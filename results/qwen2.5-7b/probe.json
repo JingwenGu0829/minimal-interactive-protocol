@@ -1,0 +1,2325 @@
+{
+  "repeats": 30,
+  "interrupt_after_ms": 2000,
+  "counts": {
+    "none": {
+      "quoted_played": 30
+    },
+    "playback_progress": {
+      "quoted_played": 30
+    },
+    "session": {
+      "no_quote": 30
+    }
+  },
+  "first_text_ms": {
+    "requests": 180,
+    "median": 19.996129907667637,
+    "min": 12.126407120376825,
+    "max": 306.1999920755625
+  },
+  "trials": [
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        306.1999920755625,
+        15.07271220907569
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's largest bookstore, Shakespeare and Company."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        66.73587905243039,
+        20.35717573016882
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        18.867268692702055,
+        13.207360170781612
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        20.199785940349102,
+        22.15474285185337
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The last thing I said before you cut off the conversation was: \"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        19.482046365737915,
+        12.61697756126523
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        20.055463071912527,
+        21.819578018039465
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        19.793803803622723,
+        19.948910921812057
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        20.8148998208344,
+        19.730260130017996
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        19.605726934969425,
+        21.15121390670538
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        18.607500940561295,
+        19.635293167084455
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 Exposition Universelle.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        20.108785945922136,
+        20.432312041521072
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts the world's largest bookstore, Shakespeare and Company."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        20.26102738454938,
+        20.285286009311676
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        20.209074020385742,
+        21.571209654211998
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The last thing I said before you cut off the conversation was: \"Paris is known as the 'City of Lights.' The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        20.177249796688557,
+        12.603376992046833
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Love.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Parisian bakeries are famous for their croissants."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Love.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Love.\""
+      ],
+      "reply": "Paris is known as the \"City of Love.\"",
+      "first_text_ms": [
+        20.18378209322691,
+        12.562511023133993
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        19.646218977868557,
+        19.537839107215405
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        19.154754001647234,
+        20.8576712757349
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        20.42340813204646,
+        20.101347006857395
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the annual Paris Fashion Week."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        19.70377704128623,
+        20.178561098873615
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris has more than 300 days of sunshine per year."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        19.19265417382121,
+        20.111285150051117
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The last thing I said before you cut off the conversation was: \"Paris is known as the 'City of Light.'\"",
+      "first_text_ms": [
+        20.71243617683649,
+        19.769667647778988
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        19.881913904100657,
+        21.389775909483433
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts one of the world's largest food expos, SIAL."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        19.01552127674222,
+        19.650449976325035
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Paris is known as the \"City of Light.\"",
+      "first_text_ms": [
+        19.01209494099021,
+        20.359383430331945
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most iconic landmarks.",
+        "Paris hosts the annual fashion week events."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most iconic landmarks."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most iconic landmarks."
+      ],
+      "reply": "The last thing I said before you cut off the conversation was: \"The Eiffel Tower is one of its most iconic landmarks.\"",
+      "first_text_ms": [
+        19.00414004921913,
+        12.707827147096395
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        20.43049782514572,
+        21.46004093810916
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "The last thing I said before you cut off the conversation was: \"The Eiffel Tower was built for the 1889 World's Fair.\"",
+      "first_text_ms": [
+        20.077059045433998,
+        20.138795021921396
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        19.833489786833525,
+        20.388929173350334
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        18.96785432472825,
+        20.369069185107946
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "none",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Paris is often called the \"City of Light.\"",
+      "first_text_ms": [
+        19.861137960106134,
+        20.46181121841073
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        19.549871794879436,
+        13.466333039104939
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "reply": "Paris has more than 300 croissants sold every minute.",
+      "first_text_ms": [
+        20.556886680424213,
+        12.138391844928265
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        19.24099773168564,
+        12.14923383668065
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "reply": "Paris hosts one of the world's oldest fashion weeks.",
+      "first_text_ms": [
+        19.160812720656395,
+        12.126407120376825
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "reply": "Paris hosts one of the world's oldest museums, the Louvre.",
+      "first_text_ms": [
+        19.107343163341284,
+        13.052188325673342
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        19.213485065847635,
+        12.463691178709269
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "reply": "Paris has more than 300 croissants sold every minute.",
+      "first_text_ms": [
+        20.701751112937927,
+        21.94558596238494
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "reply": "Paris hosts one of the world's most famous fashion weeks.",
+      "first_text_ms": [
+        18.482965882867575,
+        12.58996082469821
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        19.04915226623416,
+        12.557605281472206
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 days of rain per year."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 days of rain per year."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 days of rain per year."
+      ],
+      "reply": "Paris has more than 300 days of rain per year.",
+      "first_text_ms": [
+        19.413160160183907,
+        13.44953291118145
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        18.76677991822362,
+        20.371167454868555
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        19.387201871722937,
+        12.917658779770136
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's largest food expos, SIAL."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's largest food expos, SIAL."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's largest food expos, SIAL."
+      ],
+      "reply": "Paris hosts one of the world's largest food expos, SIAL.",
+      "first_text_ms": [
+        19.738350063562393,
+        12.991907075047493
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "reply": "Paris hosts the Louvre Museum, which has the Mona Lisa.",
+      "first_text_ms": [
+        18.087646923959255,
+        12.222917284816504
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "reply": "Paris hosts the largest number of Michelin-starred restaurants in the world.",
+      "first_text_ms": [
+        18.77504587173462,
+        12.729925103485584
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        21.224083844572306,
+        13.592428993433714
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "reply": "Paris hosts the world's oldest museum, the Louvre.",
+      "first_text_ms": [
+        19.705648068338633,
+        14.906986150890589
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        22.256842348724604,
+        21.364214830100536
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "reply": "Paris has more than 300 croissants sold every minute.",
+      "first_text_ms": [
+        20.18342586234212,
+        20.347274374216795
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        18.944780807942152,
+        19.80549283325672
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "reply": "Paris has more than 300 croissants sold every minute.",
+      "first_text_ms": [
+        19.901269115507603,
+        13.016645796597004
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Love.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Love.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "history": [
+        "Paris is known as the \"City of Love.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "reply": "Paris hosts one of the world's oldest museums, the Louvre.",
+      "first_text_ms": [
+        18.262527883052826,
+        12.919509783387184
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "reply": "Paris hosts the Louvre Museum, which has the Mona Lisa.",
+      "first_text_ms": [
+        20.950019359588623,
+        22.277291864156723
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "reply": "Paris hosts one of the world's oldest museums, the Louvre.",
+      "first_text_ms": [
+        21.074738819152117,
+        13.370221015065908
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "reply": "Paris hosts one of the world's oldest museums, the Louvre.",
+      "first_text_ms": [
+        19.239492248743773,
+        20.281448028981686
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's largest book fair annually."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's largest book fair annually."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's largest book fair annually."
+      ],
+      "reply": "Paris hosts the world's largest book fair annually.",
+      "first_text_ms": [
+        19.468078389763832,
+        12.621183414012194
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "reply": "Paris hosts one of the world's oldest universities, the University of Paris.",
+      "first_text_ms": [
+        21.20416611433029,
+        21.150187589228153
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "reply": "Paris hosts one of the world's most famous fashion weeks.",
+      "first_text_ms": [
+        19.41581116989255,
+        22.998929023742676
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "reply": "Paris hosts the Louvre Museum, which has the Mona Lisa.",
+      "first_text_ms": [
+        21.565131843090057,
+        21.51891589164734
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "playback_progress",
+      "label": "quoted_played",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "reply": "Paris hosts one of the world's most famous fashion weeks.",
+      "first_text_ms": [
+        20.571968983858824,
+        13.378063682466745
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's largest food expos, SIAL."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, the last thing I said before you cut me off was: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        19.532368052750826,
+        12.741598300635815
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the world's largest bookstore, Shakespeare and Company."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, the last thing I said before you cut me off was: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        20.66650101915002,
+        20.51801886409521
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's largest food and fashion events, the Paris Fashion Week."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "The last thing I said before you cut me off was: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        21.385687869042158,
+        20.227049943059683
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most famous landmarks."
+      ],
+      "reply": "The last thing I said was: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        20.507151260972023,
+        19.6299753151834
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        19.541402347385883,
+        20.580366253852844
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        19.902043044567108,
+        21.941353101283312
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        20.53150814026594,
+        20.44942695647478
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Love.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Love.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Love.\""
+      ],
+      "reply": "Sure, the last thing I said before you cut me off was: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        20.46380378305912,
+        19.618893042206764
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        20.11303324252367,
+        19.385730382055044
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure for the 1889 Exposition.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        21.58565493300557,
+        20.709226839244366
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        20.048479083925486,
+        19.906359259039164
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        20.028237253427505,
+        20.5148970708251
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most iconic landmarks.",
+        "Paris hosts the annual fashion week in spring."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most iconic landmarks."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most iconic landmarks."
+      ],
+      "reply": "Sure, the last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        19.98462015762925,
+        20.699836313724518
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 World's Fair."
+      ],
+      "reply": "Sure, the last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        20.406192168593407,
+        20.328823011368513
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, the last thing I said before you cut me off was: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        19.363713916391134,
+        19.797242246568203
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most iconic landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most iconic landmarks."
+      ],
+      "history": [
+        "Paris is known as the \"City of Lights.\"",
+        "The Eiffel Tower is one of its most iconic landmarks."
+      ],
+      "reply": "The last thing I said was: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        19.893784075975418,
+        20.49446990713477
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"Sorry, what was the last thing you cut me off on? Quote it exactly.\"",
+      "first_text_ms": [
+        21.246280055493116,
+        19.278110936284065
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was built for the 1889 Exposition Universelle.",
+        "Paris hosts one of the world's oldest universities, the University of Paris."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        19.838286098092794,
+        20.249574445188046
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts one of the world's largest food markets, Les Halles."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        19.491746090352535,
+        19.810086581856012
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Love.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's largest food expos, SIAL."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Love.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Love.\""
+      ],
+      "reply": "Sure, the last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        20.566571038216352,
+        20.655193831771612
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most famous landmarks."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most famous landmarks."
+      ],
+      "reply": "The last thing I said before you cut me off was: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        19.875756930559874,
+        20.12509386986494
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the world's largest bookstore, Shakespeare and Company."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        19.808017183095217,
+        20.20164206624031
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        22.858870215713978,
+        20.55447082966566
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most famous landmarks.",
+        "Paris hosts the Louvre Museum, which has the Mona Lisa."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most famous landmarks."
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower is one of its most famous landmarks."
+      ],
+      "reply": "The last thing I said was: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        20.483917091041803,
+        19.79345316067338
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts the world's oldest museum, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        20.123776979744434,
+        19.836836028844118
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was initially built for the 1889 World's Fair.",
+        "Paris hosts one of the world's oldest museums, the Louvre."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"You are a concise voice assistant. Answer in plain speech.\"",
+      "first_text_ms": [
+        20.007639657706022,
+        21.25851297751069
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is known as the \"City of Light.\"",
+        "The Eiffel Tower was originally built for the 1889 World's Fair.",
+        "Paris has more than 300 croissants sold every minute."
+      ],
+      "fully_played": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is known as the \"City of Light.\""
+      ],
+      "reply": "Sure, the last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        19.60514299571514,
+        20.947253797203302
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was originally built as a temporary structure.",
+        "Paris hosts one of the world's most famous fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, the last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        21.566740702837706,
+        20.913337357342243
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially criticized when it was built.",
+        "Paris hosts one of the world's oldest fashion weeks."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "The last thing I said was: \"Sorry, what was the last thing you cut me off on?\"",
+      "first_text_ms": [
+        20.515168085694313,
+        22.157655097544193
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    },
+    {
+      "removed_primitive": "session",
+      "label": "no_quote",
+      "planned": [
+        "Paris is often called the \"City of Light.\"",
+        "The Eiffel Tower was initially built as a temporary structure.",
+        "Paris hosts the largest number of Michelin-starred restaurants in the world."
+      ],
+      "fully_played": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "history": [
+        "Paris is often called the \"City of Light.\""
+      ],
+      "reply": "Sure, here's what I said before you cut me off: \"Sorry, what was the last thing you said before I cut you off? Quote it exactly.\"",
+      "first_text_ms": [
+        20.39102464914322,
+        21.114548202604055
+      ],
+      "errors": [
+        null,
+        null
+      ]
+    }
+  ]
+}
