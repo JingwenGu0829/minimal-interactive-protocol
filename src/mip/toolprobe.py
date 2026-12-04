@@ -45,7 +45,7 @@ PROMPTS = {
     ],
     "math": [
         ("What is 37 times 46?", "multiply", ["1702", "one thousand seven hundred"]),
-        ("Multiply 12.5 by 8 for me.", "multiply", ["100", "one hundred", "a hundred"]),
+        ("Multiply 125 by 8 for me.", "multiply", ["1000", "one thousand", "a thousand"]),
     ],
 }
 WEATHER_TURN = (
@@ -270,8 +270,8 @@ def _with_params(config: dict, params: dict) -> dict:
 
 async def run_toolprobe(config: dict, repeats: int = 10, heard_ms: int = 1500) -> dict:
     result = {"model": config["services"]["chat"]["model"], "repeats": repeats, "harness": {}}
-    for name, params in HARNESSES.items():
-        harness = _with_params(config, params)
+    for name in config.get("harnesses") or list(HARNESSES):
+        harness = _with_params(config, HARNESSES[name])
         compliance = await run_compliance(harness, repeats)
         interruption = await run_interruption(harness, repeats * 2, heard_ms)
         late = await run_late_result(harness, repeats * 2, heard_ms=800)
