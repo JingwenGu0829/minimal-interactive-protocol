@@ -47,6 +47,13 @@ class Sentence:
 
 
 RUNNING = json.dumps({"status": "running"})  # Placeholder until a tool's result arrives.
+# The same placeholder with an instruction, for models that call the tool again.
+RUNNING_WAIT = json.dumps(
+    {
+        "status": "running",
+        "note": "The result will arrive by itself. Do not call this tool again.",
+    }
+)
 
 
 @dataclass
@@ -88,6 +95,8 @@ class Session:
         speech_as_tool: bool = False,
         max_inferences: int = 4,
         record_heard_only: bool = False,
+        pending_result_note: bool = False,
+        hold_turn_for_results: bool = False,
     ):
         self.primitives = primitives
         self.speech_as_tool = speech_as_tool
@@ -96,6 +105,11 @@ class Session:
         # its full text and the result carries what was heard. With this set, the call
         # itself is rewritten to hold only what was heard.
         self.record_heard_only = record_heard_only
+        # What a tool call shows while its result is outstanding.
+        self.running_placeholder = RUNNING_WAIT if pending_result_note else RUNNING
+        # With this set, a new user turn waits for outstanding tool results before the
+        # model is called, so the model never has to decide whether to wait.
+        self.hold_turn_for_results = hold_turn_for_results
         self._inferences = 0
         self._call_runs: dict[str, Run] = {}
         self.history: list[dict] = [{"role": "system", "content": system_prompt}]
@@ -123,6 +137,8 @@ class Session:
         """Queue the turn; it starts once the previous reply has closed."""
         self._pending_users.append(text)
         if self.latest is not None and self.latest.state is not RunState.CLOSED:
+            return []
+        if self._holding():
             return []
         return self._start_run()
 
@@ -284,6 +300,15 @@ class Session:
             and self._inferences < self.max_inferences
         )
 
+    def _holding(self) -> bool:
+        """A queued user turn is waiting for a tool result from an earlier turn."""
+        return self.hold_turn_for_results and any(
+            call.result is None
+            for run in self.runs.values()
+            for call in run.calls
+            if call.name != SPEAK
+        )
+
     @staticmethod
     def _results_in(run: Run) -> bool:
         return all(call.result is not None for call in run.calls)
@@ -292,7 +317,7 @@ class Session:
         if run is None or run is not self.latest or run.state is not RunState.CLOSED:
             return []
         if self._pending_users:
-            return self._start_run()
+            return [] if self._holding() else self._start_run()
         if self._wants_follow_up(run) and self._results_in(run):
             return self._start_run()
         return []
@@ -333,7 +358,7 @@ class Session:
             }
         )
         for call in run.calls:
-            content = call.result if call.result is not None else RUNNING
+            content = call.result if call.result is not None else self.running_placeholder
             call.message = {"role": "tool", "tool_call_id": call.call_id, "content": content}
             self.history.append(call.message)
 

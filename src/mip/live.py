@@ -99,6 +99,7 @@ class LiveRunner:
         self.started_at: dict[int, float] = {}
         self.first_text_ms: dict[int, float] = {}
         self.first_audio_ms: dict[int, float] = {}
+        self.first_audio_at: dict[int, float] = {}
 
     def _elapsed_ms(self, run_id: int) -> float:
         return (time.monotonic() - self.started_at[run_id]) * 1000
@@ -119,6 +120,7 @@ class LiveRunner:
                     self.first_audio_ms.setdefault(
                         command.run_id, self._elapsed_ms(command.run_id)
                     )
+                    self.first_audio_at.setdefault(command.run_id, time.monotonic())
                     self.player.enqueue(command)
                 case EndOfAudio():
                     self.player.end_of_audio(command.run_id)
@@ -220,7 +222,10 @@ async def run_dialog(config: dict, out_dir: str | Path | None = None) -> dict:
     `primitives` object turns protocol primitives off, for example
     `{"session": false}`. With `"speech_as_tool": true` the chat model is offered the
     `speak` tool and the toy tools, and must support function calling. In that mode
-    `"record_heard_only": true` rewrites an interrupted speak call to what was heard.
+    `"record_heard_only": true` rewrites an interrupted speak call to what was heard,
+    `"pending_result_note": true` adds "do not call this tool again" to the placeholder
+    of a running tool, and `"hold_turn_for_results": true` makes a new user turn wait
+    for tool results that are still outstanding.
     """
     primitives = Primitives(**config.get("primitives", {}))
     speech_as_tool = config.get("speech_as_tool", False)
@@ -234,15 +239,19 @@ async def run_dialog(config: dict, out_dir: str | Path | None = None) -> dict:
             primitives,
             speech_as_tool=speech_as_tool,
             record_heard_only=config.get("record_heard_only", False),
+            pending_result_note=config.get("pending_result_note", False),
+            hold_turn_for_results=config.get("hold_turn_for_results", False),
         )
         runner = LiveRunner(session, chat, speech)
         turn_of_run: dict[int, int] = {}
+        turn_ready_at: dict[int, float] = {}
         for index, turn in enumerate(config["turns"]):
             await asyncio.sleep(turn.get("pause_before_ms", 0) / 1000)
             text = turn.get("user")
             if text is None:
                 text = await asr.transcribe(Path(turn["audio_path"]).read_bytes())
             before = len(session.runs)
+            turn_ready_at[index] = time.monotonic()
             runner.dispatch(session.user_turn_ready(text))
             if "interrupt_after_ms" in turn:
                 await asyncio.sleep(turn["interrupt_after_ms"] / 1000)
@@ -266,6 +275,13 @@ async def run_dialog(config: dict, out_dir: str | Path | None = None) -> dict:
                 "error": run.error,
                 "first_text_ms": runner.first_text_ms.get(run.run_id),
                 "first_audio_ms": runner.first_audio_ms.get(run.run_id),
+                # From the user's turn, so it includes any wait before the model was called.
+                "first_audio_after_turn_ms": (
+                    (runner.first_audio_at[run.run_id] - turn_ready_at[turn_of_run[run.run_id]])
+                    * 1000
+                    if run.run_id in runner.first_audio_at and run.run_id in turn_of_run
+                    else None
+                ),
                 "played_ms": run.played_ms,
                 "planned": [sentence.text for sentence in run.sentences],
                 "heard": run.heard,

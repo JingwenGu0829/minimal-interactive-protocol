@@ -129,6 +129,45 @@ class SpeechAsTool(unittest.TestCase):
         self.assertEqual(tool_messages(session)["w1"], {"temp_c": 18})
         self.assertEqual(session.rejected_events, 0)
 
+    def interrupted_with_lookup_running(self, **options):
+        session = Session("system", speech_as_tool=True, **options)
+        session.user_turn_ready("hi")
+        session.tool_call(1, "s1", "speak", {"text": "One. Two."})
+        session.audio_chunk(1, 0, 100)
+        session.synthesis_done(1, 0)
+        session.tool_call(1, "w1", "get_weather", {"city": "Paris"})
+        session.user_speech_started()
+        session.playback_stopped(1, 100)
+        return session
+
+    def test_by_default_the_next_turn_starts_while_the_lookup_is_running(self):
+        session = self.interrupted_with_lookup_running()
+        commands = session.user_turn_ready("just the temperature")
+        self.assertIsInstance(commands[0], StartGeneration)
+        self.assertEqual(json.loads(commands[0].messages[-2]["content"]), {"status": "running"})
+
+    def test_the_wait_note_tells_the_model_not_to_call_again(self):
+        session = self.interrupted_with_lookup_running(pending_result_note=True)
+        commands = session.user_turn_ready("just the temperature")
+        placeholder = json.loads(commands[0].messages[-2]["content"])
+        self.assertEqual(placeholder["status"], "running")
+        self.assertIn("Do not call this tool again", placeholder["note"])
+
+    def test_holding_the_turn_waits_for_the_result_then_starts_with_it(self):
+        session = self.interrupted_with_lookup_running(hold_turn_for_results=True)
+        self.assertEqual(session.user_turn_ready("just the temperature"), [])
+        self.assertFalse(session.idle)  # The user's turn is owed a reply.
+        commands = session.tool_result("w1", '{"temp_c": 18}')
+        self.assertIsInstance(commands[0], StartGeneration)
+        self.assertEqual(commands[0].messages[-2]["content"], '{"temp_c": 18}')
+        self.assertEqual(commands[0].messages[-1]["content"], "just the temperature")
+
+    def test_holding_the_turn_changes_nothing_when_no_result_is_outstanding(self):
+        session = self.interrupted_with_lookup_running(hold_turn_for_results=True)
+        session.tool_result("w1", '{"temp_c": 18}')
+        commands = session.user_turn_ready("just the temperature")
+        self.assertIsInstance(commands[0], StartGeneration)
+
     def test_each_call_gets_one_result(self):
         session = speaking_session()
         session.tool_call(1, "w1", "get_weather", {"city": "Paris"})
