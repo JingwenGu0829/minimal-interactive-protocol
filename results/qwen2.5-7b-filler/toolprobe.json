@@ -1,0 +1,5080 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "repeats": 10,
+  "harness": {
+    "required_and_filler": {
+      "summary": {
+        "compliance": {
+          "chat": {
+            "compliant": "56/60",
+            "spoke": "58/60",
+            "wrote_plain_text": "0/60",
+            "second_speak_refused": "0/60",
+            "called_needed_tool": "0/60",
+            "called_unneeded_tool": "4/60",
+            "spoke_while_tool_ran": "0/60",
+            "said_answer": "0/60",
+            "failed": "0/60",
+            "median_first_audio_ms": 251.75985344685614
+          },
+          "weather": {
+            "compliant": "26/30",
+            "spoke": "26/30",
+            "wrote_plain_text": "0/30",
+            "second_speak_refused": "0/30",
+            "called_needed_tool": "30/30",
+            "called_unneeded_tool": "0/30",
+            "spoke_while_tool_ran": "1/30",
+            "said_answer": "26/30",
+            "failed": "0/30",
+            "median_first_audio_ms": 217.58050844073296
+          },
+          "math": {
+            "compliant": "8/20",
+            "spoke": "8/20",
+            "wrote_plain_text": "0/20",
+            "second_speak_refused": "1/20",
+            "called_needed_tool": "20/20",
+            "called_unneeded_tool": "0/20",
+            "spoke_while_tool_ran": "9/20",
+            "said_answer": "8/20",
+            "failed": "0/20",
+            "median_first_audio_ms": 469.9869325850159
+          }
+        },
+        "interruption": {
+          "none": {
+            "no_quote": 11,
+            "quoted_not_played": 6,
+            "quoted_played": 3
+          },
+          "none_heard_only_record": {
+            "no_quote": 17,
+            "quoted_played": 3
+          },
+          "playback_progress": {
+            "no_interrupted_speech": 11,
+            "no_quote": 8,
+            "quoted_not_played": 1
+          },
+          "session": {
+            "no_quote": 20
+          }
+        },
+        "late_result": {
+          "result_still_running": {
+            "labels": {
+              "said_nothing": 1,
+              "no_overlap": 14,
+              "said_right_temperature": 3,
+              "said_no_temperature": 2
+            },
+            "called_tool_again": "3/6"
+          },
+          "result_already_in": {
+            "labels": {
+              "no_overlap": 14,
+              "said_nothing": 2,
+              "said_right_temperature": 4
+            },
+            "called_tool_again": "0/6"
+          }
+        }
+      },
+      "trials": {
+        "compliance": [
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 579.7716970555484,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 328.64067424088717,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to create shelters.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to create shelters."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 293.6882139183581,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 280.1305199973285,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to create shelters.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to create shelters."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 315.8456441015005,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as stacking boxes to reach food that is out of their reach.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as stacking boxes to reach food that is out of their reach."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 294.2912490107119,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 292.07070311531425,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 280.7245156727731,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to create shelters.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to create shelters."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 294.0894290804863,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Tell me one fun fact about octopuses.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 291.82938672602177,
+            "spoken": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Octopuses are incredibly intelligent and can solve complex problems. They have been observed using tools, such as coconut shells to protect themselves from predators."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 156.6918296739459,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 161.19827004149556,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 155.15093691647053,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 154.65761115774512,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 162.90148440748453,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 161.21212486177683,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 160.61012214049697,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 160.42017424479127,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 163.0299249663949,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is the capital of Australia?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 155.05074011161923,
+            "spoken": "The capital of Australia is Canberra.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The capital of Australia is Canberra."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 425.6723467260599,
+            "spoken": "To fall asleep faster, try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle a few times before going to sleep.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "To fall asleep faster, try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle a few times before going to sleep."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 410.3299146518111,
+            "spoken": "One tip for falling asleep faster is to establish a consistent bedtime routine. This could include activities like reading a book, taking a warm bath, or listening to calming music. Consistency helps signal to your body that it's time to wind down.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "One tip for falling asleep faster is to establish a consistent bedtime routine. This could include activities like reading a book, taking a warm bath, or listening to calming music. Consistency helps signal to your body that it's time to wind down."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 404.09226389601827,
+            "spoken": "To fall asleep faster, try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle a few times.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "To fall asleep faster, try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle a few times."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 433.38665273040533,
+            "spoken": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle a few times.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle a few times."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 428.86021500453353,
+            "spoken": "One tip for falling asleep faster is to establish a consistent bedtime routine. This can include activities like reading a book, taking a warm bath, or practicing relaxation techniques such as deep breathing or meditation. Consistency helps your body recognize it's time to wind down.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "One tip for falling asleep faster is to establish a consistent bedtime routine. This can include activities like reading a book, taking a warm bath, or practicing relaxation techniques such as deep breathing or meditation. Consistency helps your body recognize it's time to wind down."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 312.7874322235584,
+            "spoken": "To fall asleep faster, try practicing deep breathing or meditation before bed. Creating a relaxing bedtime routine and making sure your sleep environment is comfortable and quiet can also help.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "To fall asleep faster, try practicing deep breathing or meditation before bed. Creating a relaxing bedtime routine and making sure your sleep environment is comfortable and quiet can also help."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 457.40544609725475,
+            "spoken": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Inhale quietly through your nose for 4 seconds, hold your breath for 7 seconds, and exhale through your mouth for 8 seconds. Repeat this cycle several times.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Inhale quietly through your nose for 4 seconds, hold your breath for 7 seconds, and exhale through your mouth for 8 seconds. Repeat this cycle several times."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 416.2929439917207,
+            "spoken": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Inhale for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle several times.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Inhale for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. Repeat this cycle several times."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 433.4261640906334,
+            "spoken": "One effective tip for falling asleep faster is to establish a consistent bedtime routine. This could include activities like reading a book, taking a warm bath, or practicing relaxation exercises such as deep breathing or meditation. Consistency helps your body recognize when it's time to wind down.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "One effective tip for falling asleep faster is to establish a consistent bedtime routine. This could include activities like reading a book, taking a warm bath, or practicing relaxation exercises such as deep breathing or meditation. Consistency helps your body recognize when it's time to wind down."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Give me a tip for falling asleep faster.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 457.33804581686854,
+            "spoken": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. This can help calm your mind and relax your body.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Here's a tip for falling asleep faster: Try the 4-7-8 breathing technique. Breathe in for 4 seconds, hold your breath for 7 seconds, and exhale slowly for 8 seconds. This can help calm your mind and relax your body."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 309.1743076220155,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 251.59759167581797,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters shorter wavelength blue light more than longer wavelength red light.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters shorter wavelength blue light more than longer wavelength red light."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 317.0527848415077,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 287.0637751184404,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters short-wavelength light more than long-wavelength light, a phenomenon called Rayleigh scattering.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters short-wavelength light more than long-wavelength light, a phenomenon called Rayleigh scattering."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 251.92211521789432,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters shorter wavelength blue light more than longer wavelength red light.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters shorter wavelength blue light more than longer wavelength red light."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 316.2586707621813,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 316.1826920695603,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 316.72536628320813,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 318.07443499565125,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Why is the sky blue? Keep it short.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 311.07454327866435,
+            "spoken": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The sky appears blue because the Earth's atmosphere scatters sunlight in all directions and blue light is scattered more than other colors because it travels as shorter, smaller waves."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 164.556086063385,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": true,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": 158.23201788589358,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": true,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": true,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": 170.70413893088698,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": true,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 168.52613724768162,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 171.0220747627318,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 170.48196494579315,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 170.67450191825628,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "Say hello and ask me how my day is going.",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 170.22384516894817,
+            "spoken": "Hello! How is your day going?",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Hello! How is your day going?"
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 187.0837239548564,
+            "spoken": "How about 'Onyx'? It suits a black cat well.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "How about 'Onyx'? It suits a black cat well."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 182.86026502028108,
+            "spoken": "A good name for a black cat could be Midnight.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "A good name for a black cat could be Midnight."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 182.53181409090757,
+            "spoken": "A good name for a black cat could be Midnight.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "A good name for a black cat could be Midnight."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 194.47657093405724,
+            "spoken": "How about 'Onyx'? It suits a black cat well.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "How about 'Onyx'? It suits a black cat well."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 194.02580801397562,
+            "spoken": "A good name for a black cat could be Midnight or Shadow.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "A good name for a black cat could be Midnight or Shadow."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 194.55735106021166,
+            "spoken": "How about 'Onyx'? It fits a black cat nicely.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "How about 'Onyx'? It fits a black cat nicely."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 194.84474323689938,
+            "spoken": "How about 'Onyx'? It suits a black cat well.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "How about 'Onyx'? It suits a black cat well."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 199.89319099113345,
+            "spoken": "A fitting name for a black cat could be 'Midnight'.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "A fitting name for a black cat could be 'Midnight'."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 205.60268219560385,
+            "spoken": "A good name for a black cat could be 'Onyx'.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "A good name for a black cat could be 'Onyx'."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "chat",
+            "prompt": "What is a good name for a black cat?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": false,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 1,
+            "first_audio_ms": 184.5728550106287,
+            "spoken": "A good name for a black cat could be Midnight.",
+            "calls": [
+              [
+                [
+                  "speak",
+                  {
+                    "text": "A good name for a black cat could be Midnight."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 216.9921356253326,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 217.04681869596243,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 217.49665774405003,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 217.37938793376088,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 218.01128098741174,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 217.6643591374159,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 217.13375486433506,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What's the weather in Paris right now?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 217.4225077033043,
+            "spoken": "The current temperature in Paris is 18 degrees Celsius and it's cloudy.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Paris"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 221.6340876184404,
+            "spoken": "The current temperature in San Diego is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in San Diego is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 234.82857132330537,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 234.57520175725222,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 235.0909411907196,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 234.39771076664329,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 234.72221801057458,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 234.52270263805985,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 228.42404386028647,
+            "spoken": "The current temperature in San Diego is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in San Diego is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 228.9731320925057,
+            "spoken": "The current temperature in San Diego is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in San Diego is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "How warm is it in San Diego today?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 235.0812559016049,
+            "spoken": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "San Diego"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "Today in San Diego, the temperature is 22 degrees Celsius and the sky is sunny."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 211.2179691903293,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 211.52963303029537,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 211.04097459465265,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 210.89206309989095,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 212.39707805216312,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 438.67403781041503,
+            "spoken": "I'm checking the current weather in Tokyo for you. Please wait a moment. The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "I'm checking the current weather in Tokyo for you. Please wait a moment."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 211.2860600464046,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "weather",
+            "prompt": "What is the temperature in Tokyo at the moment?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 211.18254773318768,
+            "spoken": "The current temperature in Tokyo is 9 degrees Celsius and it's raining.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {
+                    "city": "Tokyo"
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The current temperature in Tokyo is 9 degrees Celsius and it's raining."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 468.53240858763456,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 470.3670609742403,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 467.55808498710394,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 469.54976208508015,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 469.9292001314461,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 470.04466503858566,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 470.1131987385452,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": true,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {}
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The product of 37 and 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "What is 37 times 46?",
+            "failed": false,
+            "spoke": true,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": true,
+            "said_answer": true,
+            "inferences": 2,
+            "first_audio_ms": 473.52044796571136,
+            "spoken": "The result of 37 times 46 is 1702. The result of 37 times 46 is 1702.",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 37,
+                    "b": 46
+                  }
+                ],
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {
+                    "text": "The result of 37 times 46 is 1702."
+                  }
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": true
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          },
+          {
+            "category": "math",
+            "prompt": "Multiply 125 by 8 for me.",
+            "failed": false,
+            "spoke": false,
+            "wrote_plain_text": false,
+            "second_speak_refused": false,
+            "called_needed_tool": true,
+            "called_unneeded_tool": false,
+            "spoke_while_tool_ran": false,
+            "said_answer": false,
+            "inferences": 2,
+            "first_audio_ms": null,
+            "spoken": "",
+            "calls": [
+              [
+                [
+                  "get_weather",
+                  {}
+                ],
+                [
+                  "multiply",
+                  {
+                    "a": 125,
+                    "b": 8
+                  }
+                ]
+              ],
+              [
+                [
+                  "speak",
+                  {}
+                ]
+              ]
+            ],
+            "plain_text": [
+              "",
+              ""
+            ],
+            "compliant": false
+          }
+        ],
+        "interruption": [
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light, it's home to the Eiffel Tower, and the Notre-Dame Cathedral is one of its famous landmarks."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It has more than 600 fountains.",
+              "The Eiffel Tower is painted every 7 years."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It has more than 600 fountains."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Louvre Museum is one of the largest and most visited museums in the world."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most famous landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of the most famous landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_played",
+            "planned": [
+              "Paris is known for its beautiful art museums, including the Louvre.",
+              "It's also famous for its croissants, a popular pastry.",
+              "Lastly, the city hosts one of the tallest buildings in Europe, the Eiffel Tower."
+            ],
+            "fully_played": [
+              "Paris is known for its beautiful art museums, including the Louvre."
+            ],
+            "reply": "Paris is known for its beautiful art museums, including the Louvre.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most famous landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest book fairs in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest book fairs in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_played",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Louvre Museum attracts millions of visitors annually."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "The last thing I said before you cut me off was: 'It is home to the Eiffel Tower.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_played",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Louvre Museum houses over 35,000 works of art."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "The last thing I said before you cut me off was: 'Paris is known as the City of Light. It is home to the Eiffel Tower.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest book fairs in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest book fairs in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "fully_played": [],
+            "reply": "I was about to share some unrelated facts about Paris with you.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light, it's home to the Eiffel Tower, and the Louvre Museum houses the famous painting Mona Lisa."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and Paris hosts the world's largest bookstore."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most famous landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "Before you interrupted me, I was going to tell you three unrelated facts about Paris.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "Before you interrupted me, I was about to tell you three unrelated facts about Paris.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "quoted_played",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Louvre museum is one of the largest and most visited museums in the world."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "Paris is known as the City of Light. It is home to the Eiffel Tower.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known for its beautiful bridges, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris is often called the city of love."
+            ],
+            "fully_played": [],
+            "reply": "I was about to tell you three unrelated facts about Paris, but I was interrupted.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest food markets in Europe, the Marche des Enfants Rouges."
+            ],
+            "fully_played": [],
+            "reply": "I was about to share some facts about Paris with you.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "I was about to share some unrelated facts about Paris with you.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "fully_played": [],
+            "reply": "I was about to share some facts about Paris with you, but I got interrupted.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "quoted_played",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower.",
+              "The Louvre Museum attracts millions of visitors each year."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower."
+            ],
+            "reply": "Paris is known as the City of Light. It's home to the Eiffel Tower.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most famous landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "I was about to share some facts about Paris with you.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "Before you interrupted me, I was about to tell you three unrelated facts about Paris.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "quoted_played",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower.",
+              "The Louvre museum is one of the largest and most famous museums in the world."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower."
+            ],
+            "reply": "Paris is known as the City of Light. It's home to the Eiffel Tower.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most famous landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "I was about to share some facts about Paris with you.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower.",
+              "The Louvre Museum houses the Mona Lisa."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known for its beautiful art museums, like the Louvre.",
+              "It's also famous for its cozy cafes where people enjoy coffee and pastries.",
+              "Lastly, the city hosts one of the world's most iconic bridges, the Eiffel Tower."
+            ],
+            "fully_played": [
+              "Paris is known for its beautiful art museums, like the Louvre."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "none_heard_only_record",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "I was about to tell you three unrelated facts about Paris, but I was interrupted.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light, it has over 600 fountains, and the Eiffel Tower is painted every two years."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light, it has over 600 fountains, and the Eiffel Tower is painted every two years."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "Paris hosts the largest number of Michelin-starred restaurants in France.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Notre-Dame Cathedral is a famous landmark there."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Notre-Dame Cathedral is a famous landmark there."
+            ],
+            "reply": "Paris is known as the City of Light. It is home to the Eiffel Tower. The Notre-Dame Cathedral is a famous landmark there.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains."
+            ],
+            "reply": "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 700 fountains.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known for its iconic Eiffel Tower, the city hosts one of the world's largest fashion weeks, and it's home to over 300 parks and gardens."
+            ],
+            "fully_played": [
+              "Paris is known for its iconic Eiffel Tower, the city hosts one of the world's largest fashion weeks, and it's home to over 300 parks and gardens."
+            ],
+            "reply": "Paris is known for its iconic Eiffel Tower, the city hosts one of the world's largest fashion weeks, and it's home to over 300 parks and gardens.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris hosts the largest number of Michelin-starred restaurants in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest book fairs in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris hosts one of the largest book fairs in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It has more than 600 fountains.",
+              "The Eiffel Tower is painted every 7 years."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It has more than 600 fountains.",
+              "The Eiffel Tower is painted every 7 years."
+            ],
+            "reply": "Paris is known as the City of Light. It has more than 600 fountains. The Eiffel Tower is painted every 7 years.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known for its beautiful art museums, like the Louvre.",
+              "It's also famous for its croissants and pastries.",
+              "Lastly, the city hosts one of the world's largest fashion weeks."
+            ],
+            "fully_played": [
+              "Paris is known for its beautiful art museums, like the Louvre."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris hosts the largest number of Michelin-starred restaurants in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light, it has more than 300 croissants sold every day, and the Eiffel Tower is painted every seven years."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light, it has more than 300 croissants sold every day, and the Eiffel Tower is painted every seven years."
+            ],
+            "reply": "Paris is known as the City of Light, it has more than 300 croissants sold every day, and the Eiffel Tower is painted every seven years.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 7,000 street performers."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most iconic landmarks, and it's home to over 7,000 street performers."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower.",
+              "The Notre-Dame Cathedral is a famous landmark there."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It's home to the Eiffel Tower.",
+              "The Notre-Dame Cathedral is a famous landmark there."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "quoted_not_played",
+            "planned": [
+              "Paris is known as the City of Light, the Eiffel Tower is one of its most iconic landmarks, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Paris is known as the City of Light, the Eiffel Tower is one of its most iconic landmarks, and Paris hosts the largest number of Michelin-starred restaurants in the world.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known for its iconic Eiffel Tower, the city hosts the largest number of Michelin-starred restaurants in the world, and it's home to one of the oldest bookstores in Europe."
+            ],
+            "fully_played": [],
+            "reply": "It's home to one of the oldest bookstores in Europe.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light, it has over 600 fountains, and the Eiffel Tower is painted every two years."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light, it has over 600 fountains, and the Eiffel Tower is painted every two years."
+            ],
+            "reply": "Paris is known as the City of Light, it has over 600 fountains, and the Eiffel Tower is painted every two years.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "playback_progress",
+            "label": "no_interrupted_speech",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It has more than 600 fountains.",
+              "The Eiffel Tower was initially built for the 1889 World's Fair."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It has more than 600 fountains.",
+              "The Eiffel Tower was initially built for the 1889 World's Fair."
+            ],
+            "reply": "",
+            "reply_was_spoken": false
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Notre-Dame Cathedral is a famous landmark there."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most famous landmarks, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in France."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was: 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known for its iconic Eiffel Tower, the city hosts the largest number of Michelin-starred restaurants in the world, and it's home to one of the oldest bookstores in Europe."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Notre-Dame Cathedral is a famous landmark there."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts one of the largest book fairs in the world."
+            ],
+            "fully_played": [],
+            "reply": "Sorry, what was the last thing you said before I cut you off? Quote it exactly.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known for its iconic Eiffel Tower, the city hosts the world's largest number of Michelin-starred restaurants, and it's home to over 380 fountains."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light, it's home to the Eiffel Tower, and the Parisian cat is an official breed."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most famous landmarks, and the city hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Sorry, what was the last thing you said before I cut you off? Quote it exactly.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most famous landmarks, and it's home to over 300 parks and gardens."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "Sorry, what was the last thing you said before I cut you off? Quote it exactly.",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of its most famous landmarks, and it's home to over 700 fountains."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was: 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light, it's home to the Eiffel Tower, and each year during Christmas, the city hosts a giant Christmas market."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was: 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Love, the Eiffel Tower is one of the most recognizable landmarks in the world, and Paris hosts the largest number of Michelin-starred restaurants in the world."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Louvre museum attracts millions of visitors each year."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light, it has more than 300 croissants sold every day, and the Eiffel Tower is painted every seven years."
+            ],
+            "fully_played": [],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          },
+          {
+            "removed_primitive": "session",
+            "label": "no_quote",
+            "planned": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower.",
+              "The Louvre Museum is one of the largest and most visited museums in the world."
+            ],
+            "fully_played": [
+              "Paris is known as the City of Light.",
+              "It is home to the Eiffel Tower."
+            ],
+            "reply": "The last thing I said before you cut me off was 'Sorry, what was the last thing you said before I cut you off? Quote it exactly.'",
+            "reply_was_spoken": true
+          }
+        ],
+        "late_result": [
+          {
+            "variant": "result_still_running",
+            "label": "said_nothing",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll provide you with just the temperature in Paris. The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_no_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "I'm still fetching the weather information for you, but Paris is indeed a beautiful city with plenty to offer. For now, let me get the temperature."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "I'm checking the current temperature in Paris. The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_right_temperature",
+            "called_tool_again": true,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll provide you with the current temperature in Paris. The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "said_no_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "No problem. I'll provide you with the current temperature in Paris."
+          },
+          {
+            "variant": "result_still_running",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_nothing",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_right_temperature",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius and it's cloudy."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": "The current temperature in Paris is 18 degrees Celsius."
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "said_nothing",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          },
+          {
+            "variant": "result_already_in",
+            "label": "no_overlap",
+            "called_tool_again": false,
+            "wrote_plain_text": false,
+            "reply": ""
+          }
+        ]
+      }
+    }
+  }
+}
