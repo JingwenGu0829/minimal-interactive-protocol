@@ -58,6 +58,13 @@ HARNESSES = {
     "tool_choice_required": {"tool_choice": "required"},
     # As above, and the system prompt asks for speech while a slow tool runs.
     "required_and_filler": {"tool_choice": "required"},
+    # Two answers to a model that calls a running tool again; see HARNESS_SESSION.
+    "required_and_wait_note": {"tool_choice": "required"},
+    "required_and_hold_turn": {"tool_choice": "required"},
+}
+HARNESS_SESSION = {
+    "required_and_wait_note": {"pending_result_note": True},
+    "required_and_hold_turn": {"hold_turn_for_results": True},
 }
 FILLER_INSTRUCTIONS = (
     "When you call a slow tool, also call speak in the same reply to tell the user "
@@ -225,6 +232,14 @@ async def run_late_result(config: dict, repeats: int, heard_ms: int) -> list[dic
                     "called_tool_again": answer["called_needed_tool"],
                     "wrote_plain_text": answer["wrote_plain_text"],
                     "reply": answer["spoken"],
+                    "answer_delay_ms": next(
+                        (
+                            run["first_audio_after_turn_ms"]
+                            for run in second
+                            if run["first_audio_after_turn_ms"] is not None
+                        ),
+                        None,
+                    ),
                 }
             )
     return trials
@@ -283,12 +298,21 @@ def _with_params(config: dict, params: dict) -> dict:
 async def run_toolprobe(config: dict, repeats: int = 10, heard_ms: int = 1500) -> dict:
     result = {"model": config["services"]["chat"]["model"], "repeats": repeats, "harness": {}}
     for name in config.get("harnesses") or ["tool_choice_auto", "tool_choice_required"]:
-        harness = _with_params(config, HARNESSES[name])
+        harness = {**_with_params(config, HARNESSES[name]), **HARNESS_SESSION.get(name, {})}
         if name == "required_and_filler":
             harness["system"] = f"{config['system']} {FILLER_INSTRUCTIONS}"
-        compliance = await run_compliance(harness, repeats)
-        interruption = await run_interruption(harness, repeats * 2, heard_ms)
-        late = await run_late_result(harness, repeats * 2, heard_ms=600)
+        only = config.get("experiments") or ["compliance", "interruption", "late_result"]
+        compliance = await run_compliance(harness, repeats) if "compliance" in only else []
+        interruption = (
+            await run_interruption(harness, repeats * 2, heard_ms)
+            if "interruption" in only
+            else []
+        )
+        late = (
+            await run_late_result(harness, repeats * 2, heard_ms=600)
+            if "late_result" in only
+            else []
+        )
         result["harness"][name] = {
             "summary": summarize(compliance, interruption, late),
             "trials": {
