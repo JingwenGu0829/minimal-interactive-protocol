@@ -70,7 +70,8 @@ def _spoken(runs: list[dict]) -> str:
 
 
 def _says(spoken: str, forms: list[str]) -> bool:
-    words = f" {_normalized(spoken.replace(',', ''))} "
+    spoken = re.sub(r"(\d)\.0+\b", r"\1", spoken.replace(",", ""))  # "1,702.0" is 1702.
+    words = f" {_normalized(spoken)} "
     return any(f" {_normalized(form)} " in words for form in forms)
 
 
@@ -104,6 +105,8 @@ def describe_turn(runs: list[dict], needed_tool: str | None, answer: list[str]) 
             (run["first_audio_ms"] for run in runs if run["first_audio_ms"] is not None), None
         ),
         "spoken": spoken,
+        "calls": [[(c["name"], c["arguments"]) for c in run["calls"]] for run in runs],
+        "plain_text": [run["text"] for run in runs],
     }
 
 
