@@ -174,8 +174,7 @@ trials of the smaller model.
 the temperature. With a tool call required, the 72B model said the right temperature in
 40 of 40 trials. When the result was already in the history it never called the tool
 again; when the call was still running it called the tool a second time in 20 of 20
-trials. The harness keeps the result of the first call, but it cannot make a model wait
-for it. The 7B model rarely spoke during the lookup (5 of 40 trials), so this test says
+trials. The model does not wait for the first call; see "Making the model wait" below. The 7B model rarely spoke during the lookup (5 of 40 trials), so this test says
 little about it.
 
 **Stop time** (`python run.py stoptime`). After the client closed the stream, the SGLang
@@ -188,6 +187,18 @@ Two side effects: under the default record it quoted an unplayed sentence in 18 
 trials (0 of 20 with the heard-only record), and when asked again before the lookup
 returned it twice stated a temperature it had invented. On the 7B model the sentence
 changed little, and compliance fell from 102 to 90 of 110 turns.
+
+**Making the model wait** (72B, tool call required, 20 trials each, user asks again while
+the lookup is running). Two changes were tried against the repeated tool call:
+
+| Setting | Config key | Called the tool again | Right temperature | First audio after the user's turn |
+| --- | --- | ---: | ---: | ---: |
+| Placeholder says "running" | (default) | 20/20 | 20/20 | 0.5 s, then a second 2.5 s lookup |
+| Placeholder adds "do not call this tool again" | `"pending_result_note": true` | 20/20 | 20/20 | 0.6 s, then a second lookup |
+| New turn waits for outstanding tool results | `"hold_turn_for_results": true` | 0/20 | 20/20 | 2.6 s |
+
+The instruction in the placeholder did nothing. Holding the turn in the coordinator
+removed the repeated call; the user hears nothing while the turn is held.
 
 **Limits.** One model family, eleven prompts, two toy tools, simulated speech. SGLang's
 `qwen` tool-call parser drops plain text that follows a tool call in the same inference,
@@ -264,7 +275,8 @@ never in the file. `params` adds fields to each request:
 
 `config/live.json` also accepts `"repeats"` (trials per prompt, default 10) and
 `"harnesses"` (which settings `toolprobe` runs: `tool_choice_auto`, `tool_choice_required`,
-`required_and_filler`).
+`required_and_filler`, `required_and_wait_note`, `required_and_hold_turn`) and
+`"experiments"` (any of `compliance`, `interruption`, `late_result`).
 
 ### Serving a model with SGLang
 
