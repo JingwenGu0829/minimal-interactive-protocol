@@ -10,6 +10,7 @@ Targets
   live      Run config/live.json against OpenAI-compatible endpoints.
   probe     Ask a real chat model what it last said, with primitives removed.
   toolprobe Test whether a real chat model can speak and use tools through tool calls.
+  stoptime  Measure how long an SGLang server keeps generating after a cancel.
   all       data, baseline, ablation, tools.
   clean     Delete everything this script builds.
 """
@@ -104,6 +105,17 @@ def build_toolprobe() -> None:
     print(f"Wrote {path.relative_to(ROOT)}")
 
 
+def build_stoptime() -> None:
+    import asyncio
+
+    from mip.stoptime import run_stoptime, write_summary
+
+    result = asyncio.run(run_stoptime(load_live_config()))
+    path = write_summary(result, ROOT / "outputs")
+    print(json.dumps({key: value for key, value in result.items() if key != "trials"}, indent=2))
+    print(f"Wrote {path.relative_to(ROOT)}")
+
+
 def build_test() -> None:
     suite = unittest.defaultTestLoader.discover(str(ROOT / "test"), top_level_dir=str(ROOT / "test"))
     result = unittest.TextTestRunner(verbosity=1).run(suite)
@@ -118,7 +130,8 @@ def build_test() -> None:
 def main(targets: list[str]) -> None:
     if not targets:
         sys.exit(__doc__)
-    known = {"test", "ablation", "tools", "data", "baseline", "live", "probe", "toolprobe", "all", "clean"}
+    known = {"test", "ablation", "tools", "data", "baseline", "live", "probe", "toolprobe", "stoptime",
+             "all", "clean"}
     unknown = set(targets) - known
     if unknown:
         sys.exit(f"Unknown targets: {sorted(unknown)}\n{__doc__}")
@@ -143,6 +156,8 @@ def main(targets: list[str]) -> None:
         build_probe()
     if "toolprobe" in targets:
         build_toolprobe()
+    if "stoptime" in targets:
+        build_stoptime()
 
 
 if __name__ == "__main__":
