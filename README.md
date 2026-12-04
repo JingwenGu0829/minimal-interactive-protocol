@@ -179,7 +179,15 @@ for it. The 7B model rarely spoke during the lookup (5 of 40 trials), so this te
 little about it.
 
 **Stop time** (`python run.py stoptime`). After the client closed the stream, the SGLang
-server reported no running request within 35 ms in all 20 trials on the 72B model.
+server reported no running request within 35 ms in all 20 trials on the 72B model. On the 7B
+model the median was 12 ms and the longest 20 ms.
+
+**Asking the model to fill waits** (`required_and_filler`, one more sentence in the system
+prompt). The 72B model then spoke during the weather lookup in 27 of 30 turns, up from 13.
+Two side effects: under the default record it quoted an unplayed sentence in 18 of 20
+trials (0 of 20 with the heard-only record), and when asked again before the lookup
+returned it twice stated a temperature it had invented. On the 7B model the sentence
+changed little, and compliance fell from 102 to 90 of 110 turns.
 
 **Limits.** One model family, eleven prompts, two toy tools, simulated speech. SGLang's
 `qwen` tool-call parser drops plain text that follows a tool call in the same inference,
